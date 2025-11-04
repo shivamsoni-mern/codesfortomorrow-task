@@ -1,0 +1,21 @@
+.card-hover:hover{
+  transform: translateY(-5px);
+  transition: trasform 0.16s ease;
+}
+
+.close-icon{
+  cursor:   pointer;
+  font-weight : 700;
+  color:  #e11d48;
+}
+
+.view-toggle{
+  cursor: pointer;
+}
+
+.loading.-screen{
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
